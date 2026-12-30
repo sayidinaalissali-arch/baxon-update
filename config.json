@@ -1,0 +1,11 @@
+{
+  "app_name": "BAXON APPS",
+  "version": "2.0.0",
+  "min_version": "1.0.0",
+  "update_url": "https://sayidinaalissali-arch.github.io/baxon-update/www/index.html",
+  "download_apk_url": "https://sayidinaalissali-arch.github.io/baxon-update/baxon.apk",
+  "force_update": false,
+  "changelog": "Update fitur baru, bug fix, tampilan lebih keren",
+  "whatsapp_contact": "6283848741350",
+  "last_updated": "2026-01-04"
+}
